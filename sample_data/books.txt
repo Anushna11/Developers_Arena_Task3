@@ -1,0 +1,10 @@
+9780134685991,Effective Java,Joshua Bloch,Programming,true,null
+9780596009205,Head First Java,Kathy Sierra,Programming,true,null
+9780132350884,Clean Code,Robert C. Martin,Programming,true,null
+9780201633610,Design Patterns,Erich Gamma,Programming,true,null
+9780135957059,The Pragmatic Programmer,Andrew Hunt,Programming,true,null
+9780143039434,The Grapes of Wrath,John Steinbeck,Fiction,true,null
+9780061120084,To Kill a Mockingbird,Harper Lee,Fiction,true,null
+9780743273565,The Great Gatsby,F. Scott Fitzgerald,Fiction,true,null
+9780452284234,1984,George Orwell,Fiction,true,null
+9780261103252,The Lord of the Rings,J.R.R. Tolkien,Fantasy,true,null
